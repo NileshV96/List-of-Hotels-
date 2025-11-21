@@ -33,3 +33,6 @@ async def ask_hotel_query(query: str = Form(...)):
 @app.get("/memory")
 async def view_memory():
     return agent.memory.get_history()
+
+
+# comment added into the main.py
